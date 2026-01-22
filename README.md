@@ -12,7 +12,16 @@
 <h4 align="center">LEO!!</h4>
 
 <p align="center">
-bog/blair in regis! <img src="https://i.postimg.cc/8CczN22T/BBF0-FC51-9164-4-CFD-9-F3-D-3-B1-DE6231-E28.gif"> cst! +.
+bog/blair in regis! <img src="https://i.postimg.cc/8CczN22T/BBF0-FC51-9164-4-CFD-9-F3-D-3-B1-DE6231-E28.gif"> cst! +. 
+</p>
+
+<p align="center">
+<img src="https://i.postimg.cc/Kcp7Pdtv/IMG_9985.webp"> under 14 dni unless 4 regi purposes please!
+</p>
+
+
+<p align="center">
+<a href="https://rentry.co/shadwthehedgehog1"> byi + full dni </a>
 </p>
 
 <p align="center">
