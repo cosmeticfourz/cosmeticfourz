@@ -16,7 +16,7 @@ bog/blair in regis! <img src="https://i.postimg.cc/8CczN22T/BBF0-FC51-9164-4-CFD
 </p>
 
 <p align="center">
-<img src="https://i.postimg.cc/Kcp7Pdtv/IMG_9985.webp"> under 14 dni unless 4 regi purposes please!
+<img src="https://i.postimg.cc/Kcp7Pdtv/IMG_9985.webp"> under 14 dni unless 4 regi or rp/game hosting purposes please!
 </p>
 
 
