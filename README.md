@@ -1,4 +1,8 @@
+![counter](https://komarev.com/ghpvc/?username=cosmeticfourz&color=green)
+<br>
+
 <h5 align="left"><a href="https://github.com/cosmeticfourz"> ₊˚ all in all, i've always had the same thoughts riling up in my heart , , , 🪽 </a></h5>
+
 
 <br>
 
