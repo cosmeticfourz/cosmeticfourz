@@ -34,7 +34,7 @@ bog in regis! <img src="https://i.postimg.cc/8CczN22T/BBF0-FC51-9164-4-CFD-9-F3-
 </p>
 
 <p align="center">
-<a href="https://cosmeticfourz.atabook.org/"> SIGN MY ATA!!!</a> <img src="https://i.postimg.cc/cLNsmB2v/IMG-6007.gif"> <a href="https://cosmeticfourz.straw.page/"> STRAWPAGE!! </a> <img src="https://i.postimg.cc/VLPNvgK7/0-B0-FA249-AC79-44-AC-A1-EE-E3440-E0-F18-EA.gif"> <a href="https://rentry.co/shadwthehedgehog"> RENTRY!!!</a>
+<a href="https://cosmeticfourzz.atabook.org/"> SIGN MY ATA!!!</a> <img src="https://i.postimg.cc/cLNsmB2v/IMG-6007.gif"> <a href="https://cosmeticfourz.straw.page/"> STRAWPAGE!! </a> <img src="https://i.postimg.cc/VLPNvgK7/0-B0-FA249-AC79-44-AC-A1-EE-E3440-E0-F18-EA.gif"> <a href="https://rentry.co/shadwthehedgehog"> RENTRY!!!</a>
   </p>
 
 <br>
